@@ -32,8 +32,8 @@ precise-tokens = ["tiktoken>=0.5"]
 dev = ["pytest>=7.0"]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/reposcribe"
-Issues = "https://github.com/YOUR_USERNAME/reposcribe/issues"
+Homepage = "https://github.com/gibcou/reposcribe-"
+Issues = "https://github.com/gibcou/reposcribe-/issues"
 
 [project.scripts]
 reposcribe = "reposcribe.cli:main"

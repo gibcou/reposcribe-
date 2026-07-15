@@ -6,7 +6,7 @@ and small, well-tested PRs are the easiest to review and merge quickly.
 ## Getting set up
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/reposcribe.git
+git clone https://github.com/gibcou/reposcribe-.git
 cd reposcribe
 pip install -e ".[dev]"
 pytest tests/ -v
